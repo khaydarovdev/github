@@ -930,3 +930,4 @@
 [2026-12-13 09:14:42 AM] Small steps every day.
 [2026-12-13 09:14:42 AM] The habit of showing up wins the game.
 [2026-12-13 09:14:42 AM] Push yourself, because no one else is going to do it for you.
+[2026-12-13 11:06:00 AM] Consistency is more important than intensity.
